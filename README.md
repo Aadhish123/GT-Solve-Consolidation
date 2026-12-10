@@ -304,13 +304,6 @@ python -m pytest -v
 
 ---
 
-## Future Enhancements
-
-- Configurable source definitions and priority rules.
-- Support for additional spreadsheet formats.
-- Detailed execution logging.
-- Performance improvements for large datasets.
-- Graphical user interface for non-technical users.
 
 ---
 
